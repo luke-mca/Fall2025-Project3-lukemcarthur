@@ -1,0 +1,33 @@
+﻿@model LectureWebApp.Models.HomeViewModel
+
+<div class="container mt-4">
+    <div class="text-center mb-4">
+        <h1>Movie Mania</h1>
+        <p>Check out the movies and actors in our database</p>
+    </div>
+
+    <h2>Movies</h2>
+    <div class="mb-4">
+        @foreach (var title in Model.MovieTitles)
+        {
+            <div class="card mb-2 shadow-sm">
+                <div class="card-body">
+                    @title
+                </div>
+            </div>
+        }
+    </div>
+
+    <h2>Actors</h2>
+    <div class="mb-4">
+        @foreach (var name in Model.ActorNames)
+        {
+            <div class="card mb-2 shadow-sm">
+                <div class="card-body">
+                    @name
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
